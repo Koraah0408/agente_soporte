@@ -45,7 +45,7 @@ Ejecuta el script principal:
 python agente_soporte.py
 ```
 
-## 📸 Capturas
+## 📸 Capturas — Práctica 1 (agente en la computadora)
 
 ### 1. Formulario de Quejas (Google Forms)
 Entrada del usuario: el cliente escribe su nombre y su queja, sugerencia o comentario.
@@ -61,3 +61,30 @@ El script arranca, revisa la hoja y vuelve a revisar automáticamente cada ciert
 Base de datos con el análisis de Gemini: **Clasificación IA** (columna D), **Sentimiento IA** (columna E) y **Agente Ejecutado** (columna F).
 
 ![Hoja de cálculo con los resultados del agente](capturas/google_sheet_resultados.png)
+
+## ☁️ Capturas — Práctica 2 (agente en la nube con GitHub Actions)
+
+### 1. Ejecuciones en GitHub Actions
+Ejecuciones manuales (`workflow_dispatch`) y programadas (`schedule`, cada 30 minutos) terminadas en verde.
+
+![Pestaña Actions con ejecuciones manuales y programadas](capturas/p2_actions_ejecuciones.png)
+
+### 2. Registros del paso "Ejecutar el agente"
+El agente corre con `python agente_soporte.py --una-vez`, procesa una queja nueva y termina.
+
+![Registros de GitHub Actions procesando una queja](capturas/p2_actions_log_agente.png)
+
+### 3. Página principal en GitHub Pages
+https://koraah0408.github.io/agente-soporte-info/
+
+![Página principal de Agente de Soporte IA](capturas/p2_pages_index.png)
+
+### 4. Política de privacidad en GitHub Pages
+https://koraah0408.github.io/agente-soporte-info/privacidad.html
+
+![Política de privacidad](capturas/p2_pages_privacidad.png)
+
+### 5. App de Google en producción
+Sección **Público** de Google Cloud con el estado de publicación **En producción**.
+
+![Google Cloud: estado En producción](capturas/p2_google_cloud_produccion.png)
