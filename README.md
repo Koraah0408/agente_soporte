@@ -88,3 +88,20 @@ https://koraah0408.github.io/agente-soporte-info/privacidad.html
 Sección **Público** de Google Cloud con el estado de publicación **En producción**.
 
 ![Google Cloud: estado En producción](capturas/p2_google_cloud_produccion.png)
+
+## 🐳 Capturas — Práctica 3 (agente en un contenedor Docker)
+
+### 1. Archivos de Docker en el repositorio
+El `Dockerfile` y el `.dockerignore` están subidos al repositorio; `.env`, `token.env` y `client_secrets.json` no.
+
+![Repositorio con Dockerfile y .dockerignore](capturas/p3_repo_archivos.png)
+
+### 2. Dockerfile
+Parte de `python:3.12-slim`, copia primero `requirements.txt` para aprovechar la caché de capas y arranca con `ENTRYPOINT ["python", "agente_soporte.py"]`.
+
+![Contenido del Dockerfile](capturas/p3_dockerfile.png)
+
+### 3. .dockerignore
+Excluye los secretos y archivos que no deben entrar a la imagen.
+
+![Contenido del .dockerignore](capturas/p3_dockerignore.png)
