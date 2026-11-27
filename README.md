@@ -44,3 +44,20 @@ Ejecuta el script principal:
 ```bash
 python agente_soporte.py
 ```
+
+## 📸 Capturas
+
+### 1. Formulario de Quejas (Google Forms)
+Entrada del usuario: el cliente escribe su nombre y su queja, sugerencia o comentario.
+
+![Formulario de Quejas y Sugerencias](capturas/formulario_quejas.png)
+
+### 2. Agente ejecutándose en la terminal
+El script arranca, revisa la hoja y vuelve a revisar automáticamente cada cierto tiempo.
+
+![Agente de soporte corriendo en la terminal](capturas/terminal_agente.png)
+
+### 3. Resultados en Google Sheets
+Base de datos con el análisis de Gemini: **Clasificación IA** (columna D), **Sentimiento IA** (columna E) y **Agente Ejecutado** (columna F).
+
+![Hoja de cálculo con los resultados del agente](capturas/google_sheet_resultados.png)
