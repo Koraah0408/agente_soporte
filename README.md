@@ -105,3 +105,38 @@ Parte de `python:3.12-slim`, copia primero `requirements.txt` para aprovechar la
 Excluye los secretos y archivos que no deben entrar a la imagen.
 
 ![Contenido del .dockerignore](capturas/p3_dockerignore.png)
+
+## 🚂 Capturas — Práctica 4 (agente en la nube con Railway)
+
+### 1. Railway CLI instalada y sesión iniciada
+`railway --version` y `railway whoami`.
+
+![railway --version y railway whoami](capturas/p4_railway_version_whoami.png)
+
+### 2. Variables del servicio (valores ocultos)
+`GEMINI_API_KEY` y `GOOGLE_TOKEN_JSON` guardadas en la pestaña **Variables** del servicio `agente`.
+
+![Pestaña Variables en Railway](capturas/p4_railway_variables.png)
+
+### 3. Proyecto y servicio en línea
+Proyecto `agente-soporte-ia` con el servicio `agente` **Online** y el despliegue `railway up` activo.
+
+![Panel de Railway con el servicio agente en verde](capturas/p4_railway_panel.png)
+
+### 4. Registros del agente corriendo en Railway
+El agente revisa la hoja cada minuto en modo continuo.
+
+![Deploy Logs del servicio agente](capturas/p4_railway_deploy_logs.png)
+
+### 5. Prueba de punta a punta
+`railway status` con el servicio **Online** y `railway logs` con la queja nueva procesada por Railway (fila 21):
+
+![railway status y railway logs con la queja procesada](capturas/p4_railway_logs_queja.png)
+
+La misma fila clasificada en Google Sheets:
+
+![Google Sheet con la fila 21 clasificada](capturas/p4_sheet_fila_railway.png)
+
+### 6. Consumo del servicio (Usage)
+
+![Página Usage de Railway](capturas/p4_railway_usage.png)
